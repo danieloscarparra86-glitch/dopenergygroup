@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DOP Energy Group</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#002b6b,#001a3d);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.logo{
+    width:120px;
+    height:120px;
+    margin:0 auto 20px;
+    border:4px solid #ffd700;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:60px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    color:#ffd700;
+    font-size:1.2rem;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section{
+    padding:70px 20px;
+}
+
+h2{
+    text-align:center;
+    color:#002b6b;
+    margin-bottom:40px;
+    font-size:2.2rem;
+}
+
+.servicios{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#002b6b;
+    margin-bottom:15px;
+}
+
+.beneficios{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+.beneficio{
+    background:#002b6b;
+    color:white;
+    width:300px;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.contacto{
+    background:#002b6b;
+    color:white;
+    text-align:center;
+}
+
+.contacto h2{
+    color:white;
+}
+
+.contacto p{
+    margin:10px 0;
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 35px;
+    background:#ffd700;
+    color:#002b6b;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+footer{
+    background:#001429;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+header h1{
+    font-size:2rem;
+}
+
+}
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">?</div>
+
+<h1>DOP ENERGY GROUP</h1>
+
+<p>Soluciones Eléctricas Domiciliarias e Industriales</p>
+
+</header>
+
+<section>
+
+<div class="container">
+
+<h2>Sobre Nosotros</h2>
+
+<p style="text-align:center; max-width:900px; margin:auto; line-height:1.8;">
+DOP Energy Group ofrece servicios eléctricos profesionales para hogares,
+comercios e industrias. Trabajamos con responsabilidad, seguridad y calidad,
+garantizando instalaciones eficientes y soluciones confiables para cada proyecto.
+</p>
+
+</div>
+
+</section>
+
+<section style="background:white;">
+
+<div class="container">
+
+<h2>Nuestros Servicios</h2>
+
+<div class="servicios">
+
+<div class="card">
+<h3>? Instalaciones Eléctricas</h3>
+<p>Montaje completo de instalaciones nuevas para viviendas y empresas.</p>
+</div>
+
+<div class="card">
+<h3>?? Reparaciones</h3>
+<p>Mantenimiento preventivo y correctivo de sistemas eléctricos.</p>
+</div>
+
+<div class="card">
+<h3>?? Iluminación</h3>
+<p>Diseño e instalación de iluminación interior y exterior.</p>
+</div>
+
+<div class="card">
+<h3>?? Tableros Eléctricos</h3>
+<p>Armado, modernización y reparación de tableros.</p>
+</div>
+
+<div class="card">
+<h3>?? Cableado Industrial</h3>
+<p>Instalaciones para industrias, comercios y grandes proyectos.</p>
+</div>
+
+<div class="card">
+<h3>?? Diagnóstico de Fallas</h3>
+<p>Detección rápida y solución efectiva de problemas eléctricos.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2>¿Por Qué Elegirnos?</h2>
+
+<div class="beneficios">
+
+<div class="beneficio">
+<h3>? Atención Rápida</h3>
+<p>Respuesta inmediata para resolver urgencias.</p>
+</div>
+
+<div class="beneficio">
+<h3>? Trabajos Garantizados</h3>
+<p>Calidad y respaldo en cada trabajo realizado.</p>
+</div>
+
+<div class="beneficio">
+<h3>?? Seguridad</h3>
+<p>Cumplimiento de todas las normas eléctricas vigentes.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="contacto">
+
+<h2>Contacto</h2>
+
+<p><strong>Daniel Oscar Parra</strong></p>
+
+<p>Técnico Electromecánico</p>
+
+<p>?? +54 9 236 459 8410</p>
+
+<p>?? danieloscarparra@outlook.com.ar</p>
+
+<p>?? Neuquén Capital y alrededores</p>
+
+<a href="https://wa.me/5492364598410" class="btn" target="_blank">
+    Solicitar Presupuesto
+</a>
+
+</section>
+
+<footer>
+© 2026 DOP Energy Group - Todos los derechos reservados
+</footer>
+
+</body>
+</html>
